@@ -1,0 +1,64 @@
+---
+// src/components/Footer.astro
+---
+<footer class="w-full bg-[#E7E7F4] font-sans mt-auto">
+  <div class="max-w-[1440px] mx-auto px-6 lg:px-16 py-16 lg:py-20 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-12 lg:gap-16">
+    
+    <div class="flex flex-col gap-4">
+      <h4 class="text-brand-black text-[16px] font-bold border-b border-gray-300 pb-4">About</h4>
+      <ul class="flex flex-col gap-4 mt-2 text-[15px]">
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Our Team</a></li>
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Our method</a></li>
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col gap-4">
+      <h4 class="text-brand-black text-[16px] font-bold border-b border-gray-300 pb-4">Our services</h4>
+      <ul class="flex flex-col gap-4 mt-2 text-[15px]">
+        <li><a href="/services" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">UX Design</a></li>
+        <li><a href="/services" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">UX Consulting</a></li>
+        <li><a href="/services" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Development</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col gap-4">
+      <h4 class="text-brand-black text-[16px] font-bold border-b border-gray-300 pb-4">Legal</h4>
+      <ul class="flex flex-col gap-4 mt-2 text-[15px]">
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Cookies policy</a></li>
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Terms & Conditions</a></li>
+        <li><a href="" class="text-brand-gray hover:text-brand-blue transition-colors duration-200">Privacy policy</a></li>
+      </ul>
+    </div>
+
+    <div class="flex flex-col justify-between gap-8">
+      <div class="flex flex-col gap-4">
+        <h4 class="text-brand-black text-[16px] font-bold border-b border-gray-300 pb-4">Contact</h4>
+        <ul class="flex flex-col gap-4 mt-2 text-[15px]">
+          <li>
+            <a href="mailto:hello@weserve.com" class="text-brand-gray hover:text-brand-blue transition-colors">
+              hello@weserve.com
+            </a>
+          </li>
+          <li class="text-brand-gray">+34 644 00 00 00</li>
+        </ul>
+      </div>
+
+      <div class="flex items-center gap-5 mt-auto">
+        <a href="#" class="transition-transform duration-200 hover:-translate-y-1 hover:opacity-80">
+          <img src="/icons/socials/Facebook.svg" alt="Facebook" class="w-4 h-4 object-contain" />
+        </a>
+        <a href="#" class="transition-transform duration-200 hover:-translate-y-1 hover:opacity-80">
+          <img src="/icons/socials/Instagram.svg" alt="Instagram" class="w-4 h-4 object-contain" />
+        </a>
+        <a href="#" class="transition-transform duration-200 hover:-translate-y-1 hover:opacity-80">
+          <img src="/icons/socials/Linkedin.svg" alt="LinkedIn" class="w-4 h-4 object-contain" />
+        </a>
+        <a href="#" class="transition-transform duration-200 hover:-translate-y-1 hover:opacity-80">
+          <img src="/icons/socials/Twitter.svg" alt="Twitter" class="w-4 h-4 object-contain" />
+        </a>
+      </div>
+    </div>
+
+  </div>
+</footer>

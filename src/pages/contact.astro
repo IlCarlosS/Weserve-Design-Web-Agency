@@ -1,0 +1,165 @@
+---
+// src/pages/contact.astro
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Contact Us | Weserve">
+  
+  <!-- ==========================================
+       SECCIÓN SUPERIOR: HERO DE CONTACTO (Split 50/50 Full-Width)
+       ========================================== -->
+  <section class="w-full grid grid-cols-1 lg:grid-cols-2 min-h-[450px]">
+    
+    <!-- Bloque Izquierdo: Información de Contacto -->
+    <div class="bg-brand-blue text-white px-6 py-16 sm:p-12 lg:p-24 flex flex-col justify-center items-start">
+      <h1 class="text-white text-4xl lg:text-h1 mb-8 leading-tight">
+        We'd love to talk to you. <br />
+        Let's chat!
+      </h1>
+      
+      <!-- Listado de datos directos usando la fuente Sans (Cairo) -->
+      <div class="flex flex-col gap-4 font-sans text-[15px] lg:text-[16px] text-white/90">
+        <p class="font-bold text-white/90">
+          hello@weserve.com
+        </p>
+        <p class="font-medium text-white/90">
+          +1 234 234 556
+        </p>
+        <p class="font-light max-w-xs leading-relaxed text-white/90">
+          205-167 Union St, Brooklyn, NY 11231
+        </p>
+      </div>
+    </div>
+
+    <!-- Bloque Derecho: Mapa Estático con Marcador Realzado -->
+    <!-- Envolvemos en un enlace para que si dan clic, los mande a Google Maps real -->
+    <a 
+      href="https://maps.google.com" 
+      target="_blank" 
+      rel="noopener noreferrer" 
+      class="relative w-full h-[300px] lg:h-auto overflow-hidden group block"
+    >
+      <!-- Imagen de tu mapa en la carpeta public -->
+      <img 
+        src="/images/image8.jpg" 
+        alt="Weserve Location Map" 
+        class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-102" 
+      />
+      
+      <!-- Efecto de Marcador Rosa Vibrante (Brand Accent) posicionado absolutamente -->
+      <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex items-center justify-center">
+        <!-- Onda expansiva externa -->
+        <span class="absolute inline-flex h-12 w-12 rounded-full bg-brand-accent/30 animate-ping"></span>
+        <!-- Círculo translúcido mediano -->
+        <span class="absolute inline-flex h-8 w-8 rounded-full bg-brand-accent/40"></span>
+        <!-- Punto sólido central -->
+        <span class="relative inline-flex rounded-full h-4 w-4 bg-brand-accent shadow-md"></span>
+      </div>
+    </a>
+
+  </section>
+
+  <!-- ==========================================
+       SECCIÓN INFERIOR: FORMULARIO Y REDES SOCIALES (Contenedor Estándar)
+       ========================================== -->
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-16 py-20 lg:py-32 grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
+    
+    <!-- Columna Izquierda: Mensaje y Redes Sociales -->
+    <div class="max-w-lg">
+      <h2 class="text-brand-black text-3xl lg:text-h2 mb-6 leading-tight">
+        Leave a message and connect with us
+      </h2>
+      <p class="text-[16px] leading-relaxed mb-10 text-brand-gray">
+        Ready to transform your digital experience? Reach out to discuss your next project, request a consultation, or learn more about how our design process can help your business grow.
+      </p>
+
+      <!-- Enlaces Redes Sociales Verticales con Iconos -->
+      <div class="flex flex-col gap-5 font-sans">
+        <a href="#" class="flex items-center gap-4 text-brand-black/80 hover:text-brand-blue transition-colors group">
+          <img src="/icons/socials/Twitter.svg" alt="Twitter" class="w-5 h-5 object-contain" />
+          <span class="text-[15px] font-medium">Twitter</span>
+        </a>
+        <a href="#" class="flex items-center gap-4 text-brand-black/80 hover:text-brand-blue transition-colors group">
+          <img src="/icons/socials/Instagram.svg" alt="Instagram" class="w-5 h-5 object-contain" />
+          <span class="text-[15px] font-medium">Instagram</span>
+        </a>
+        <a href="#" class="flex items-center gap-4 text-brand-black/80 hover:text-brand-blue transition-colors group">
+          <img src="/icons/socials/Facebook.svg" alt="Facebook" class="w-5 h-5 object-contain" />
+          <span class="text-[15px] font-medium">Facebook</span>
+        </a>
+        <a href="#" class="flex items-center gap-4 text-brand-black/80 hover:text-brand-blue transition-colors group">
+          <img src="/icons/socials/Linkedin.svg" alt="LinkedIn" class="w-5 h-5 object-contain" />
+          <span class="text-[15px] font-medium">LinkedIn</span>
+        </a>
+      </div>
+    </div>
+
+    <!-- Columna Derecha: Formulario de Contacto -->
+    <form class="w-full flex flex-col gap-6 font-sans" onsubmit="event.preventDefault();">
+      
+      <!-- Campo: Nombre -->
+      <div class="flex flex-col gap-2">
+        <label for="name" class="text-brand-black font-semibold text-[14px] tracking-wide">Your Name</label>
+        <input 
+          type="text" 
+          id="name" 
+          name="name" 
+          required
+          class="w-full bg-white border border-zinc-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue outline-none px-4 py-3 text-[15px] transition-all rounded-sm"
+        />
+      </div>
+
+      <!-- Campo: Email -->
+      <div class="flex flex-col gap-2">
+        <label for="email" class="text-brand-black font-semibold text-[14px] tracking-wide">Your E-mail</label>
+        <input 
+          type="email" 
+          id="email" 
+          name="email" 
+          required
+          class="w-full bg-white border border-zinc-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue outline-none px-4 py-3 text-[15px] transition-all rounded-sm"
+        />
+      </div>
+
+      <!-- Campo: Mensaje -->
+      <div class="flex flex-col gap-2">
+        <label for="message" class="text-brand-black font-semibold text-[14px] tracking-wide">Your Message</label>
+        <textarea 
+          id="message" 
+          name="message" 
+          rows="5" 
+          required
+          class="w-full bg-white border border-zinc-200 focus:border-brand-blue focus:ring-1 focus:ring-brand-blue outline-none px-4 py-3 text-[15px] transition-all rounded-sm resize-none"
+        ></textarea>
+      </div>
+
+      <!-- Casilla de Verificación (Terms & Conditions) -->
+      <div class="flex items-center gap-3 mt-2">
+        <input 
+          type="checkbox" 
+          id="terms" 
+          name="terms" 
+          required
+          class="w-4 h-4 text-brand-blue border-zinc-300 rounded focus:ring-brand-blue"
+        />
+        <label for="terms" class="text-brand-gray text-[14px]">
+          Agree to <a href="" class="text-brand-black underline hover:text-brand-blue transition-colors">Terms and Conditions</a>
+        </label>
+      </div>
+
+      <!-- Botón Enviar estilo píldora con Icono -->
+      <div class="mt-4">
+        <button 
+          type="submit" 
+          class="inline-flex items-center justify-center gap-3 px-8 py-3 bg-brand-blue text-white font-semibold rounded-full hover:bg-opacity-90 hover:scale-102 transition-all cursor-pointer shadow-md text-[15px] group"
+        >
+          Send
+          <img src="/icons/tools/Send_modified.svg" alt="Send Icon" class="w-4 h-4 object-contain transition-transform group-hover:translate-x-1" />
+        </button>
+      </div>
+
+    </form>
+
+  </section>
+
+</Layout>

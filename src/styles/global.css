@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@200..1000&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap');
+@import "tailwindcss";
+@theme {
+  /* Paleta de colores */
+  --color-brand-blue: #3E20E4;
+  --color-brand-accent: #FF00B8;
+  --color-brand-secondary: #3DD1DB;
+  --color-brand-bg: #FBFBFB;
+  --color-brand-gray: #737373;
+  --color-brand-black: #222222;
+
+  /* Familias tipográficas */
+  --font-serif: "Noto Serif", serif;
+  --font-sans: "Cairo", sans-serif;
+
+  /* Tamaños de texto personalizados */
+  --text-display: 60px;
+  --text-h1: 56px;
+  --text-h2: 48px;
+  --text-h3: 38px;
+  --text-h4: 32px;
+}
+
+/* Reglas globales y automatización de etiquetas HTML */
+@layer base {
+  /* Cairo como fuente por defecto para todo el documento */
+  html {
+    font-family: var(--font-sans);
+  }
+
+  /* Noto Serif para todos los encabezados */
+  h1, h2, h3, h4, h5, h6, .font-display {
+    font-family: var(--font-serif);
+    font-optical-sizing: auto;
+  }
+
+  /* Tamaños y pesos por defecto usando las utilidades generadas */
+  h1 { @apply text-h1 font-bold leading-tight; }
+  h2 { @apply text-h2 font-bold leading-tight; }
+  h3 { @apply text-h3 font-semibold leading-tight; }
+  h4 { @apply text-h4 font-medium leading-snug; }
+  
+  /* Párrafos con el gris de la marca */
+  p {
+    @apply text-brand-gray;
+  }
+}

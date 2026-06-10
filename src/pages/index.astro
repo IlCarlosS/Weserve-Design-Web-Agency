@@ -1,0 +1,296 @@
+---
+// src/pages/index.astro
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Weserve | Design and Web Design Agency">
+  
+  <!-- ==========================================
+       SECTION 1: HERO / TESTIMONIAL INTRO 
+       ========================================== -->
+  <!-- padding para pantallas chicas (px-6) y grandes (lg:px-16) -->
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-16 pt-16 lg:pt-24 pb-32">
+    
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-y-12 lg:gap-x-16 items-start">
+      
+      <div class="order-1 lg:order-1 lg:col-start-1 lg:row-start-1 flex flex-col justify-center">
+        <h1 class="text-5xl lg:text-display mb-4 text-brand-black">
+          Our happy clients <br class="hidden sm:block" /> 
+          define our success
+        </h1>
+        <a href="#" class="text-brand-blue font-bold text-[15px] inline-flex items-center gap-2 hover:underline mb-4 lg:mb-0">
+          See all stories <span>&rarr;</span>
+        </a>
+      </div>
+
+      <div class="order-2 lg:order-2 lg:col-start-2 lg:row-start-1 lg:row-span-2 relative lg:pl-10 w-full">
+        <img src="/images/image0.jpg" alt="Workspace" class="w-full h-[400px] lg:h-[600px] object-cover rounded-sm shadow-xl" />
+        
+        <div class="absolute -bottom-8 left-0 lg:left-10 bg-brand-blue p-6 lg:p-8 w-[90%] sm:w-72 shadow-2xl">
+          <p class="text-white font-bold text-xl lg:text-[22px] leading-tight font-serif">
+            Pay Your Deliveries <br />
+            With Contactless
+          </p>
+        </div>
+      </div>
+
+      <!-- Bloque 3: Tarjetas (Orden 3 en móviles, Izquierda abajo en desktop) -->
+      <div class="order-3 lg:order-3 lg:col-start-1 lg:row-start-2 flex flex-col sm:flex-row gap-6 mt-6 lg:mt-0">
+
+        <div class="bg-white p-8 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.08)] rounded-sm w-full sm:w-64 border border-zinc-100 flex flex-col items-start">
+          <img src="/images/logo1.png" alt="Golden G Logo" class="h-10 mb-6 object-contain" />
+          <h4 class="text-brand-black font-bold mb-3 text-lg">Golden G</h4>
+          <p class="text-sm leading-relaxed mb-6">A complete brand identity and UX redesign aimed at increasing user engagement and streamlining the checkout process for this premium platform.</p>
+          <a href="#" class="text-brand-blue font-semibold text-sm mt-auto hover:underline">Read More</a>
+        </div>
+
+        <div class="bg-white p-8 shadow-[0_10px_40px_-10px_rgba(0,0,0,0.08)] rounded-sm w-full sm:w-64 border border-zinc-100 flex flex-col items-start">
+          <img src="/images/logo2.png" alt="Sound & Sand Logo" class="h-10 mb-6 object-contain" />
+          <h4 class="text-brand-black font-bold mb-3 text-lg">Sound & Sand</h4>
+          <p class="text-sm leading-relaxed mb-6">An immersive mobile application designed to connect music lovers with exclusive beach festivals, featuring seamless ticketing and social sharing.</p>
+          <a href="#" class="text-brand-blue font-semibold text-sm mt-auto hover:underline">Read More</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 2:
+       ========================================== -->
+  <section class="max-w-[1440px] mx-auto px-16 py-32">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      
+      <div class="flex justify-center">
+        <img src="/images/image1.png" alt="VR Headset" class="w-full max-w-lg object-contain drop-shadow-2xl hover:-translate-y-4 transition-transform duration-500" />
+      </div>
+
+      <div class="max-w-md">
+        <h2 class="text-brand-black mb-6">
+          We create the best digital <br />
+          products for you
+        </h2>
+        <p class="mb-10 text-[16px] leading-relaxed">
+          Our team blends innovative design with strategic thinking to build engaging digital experiences. We focus on understanding your users to deliver solutions that drive real business results.
+        </p>
+        
+        <a href="#" class="inline-block px-8 py-3.5 bg-brand-accent text-white font-semibold rounded-full hover:bg-opacity-90 hover:scale-105 transition-all shadow-md text-[15px]">
+          Explore <span>&rarr;</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 3: MID-PAGE CTA BANNER
+       ========================================== -->
+  <section class="w-full bg-brand-blue py-20 lg:py-24 mt-10">
+    <div class="max-w-[1440px] mx-auto px-6 lg:px-16 text-center flex flex-col items-center">
+      <h2 class="text-white mb-6 text-4xl lg:text-h2">Contact for a free quote</h2>
+      <p class="text-white/80 max-w-2xl mx-auto mb-8 text-[15px] lg:text-[16px] font-light leading-relaxed">
+        Ready to bring your vision to life? Get in touch with us today to discuss your goals, explore our tailored solutions, and receive a personalized project estimate.
+      </p>
+      <p class="text-white font-bold text-lg lg:text-xl mb-10 tracking-wide">
+        Call us at <span class="font-serif">+1 (555) 234-5678</span>
+      </p>
+      
+      <!-- inline-flex para centrar texto y SVG -->
+      <a href="tel:+15552345678" class="inline-flex items-center justify-center gap-3 px-10 py-3 border border-white text-white font-semibold rounded-full transition-colors duration-300 text-[15px] group">
+        Call us 
+        <img src="/icons/tools/Phone_modified.svg" alt="Phone" class="w-5 h-5 object-contain transition-transform group-hover:scale-110" />
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 4: OUR SERVICE (GRID 3x2)
+       ========================================== -->
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-16 py-20 lg:py-32">
+    <div class="text-center mb-16">
+      <h2 class="text-brand-black text-4xl lg:text-h2">Our Service</h2>
+    </div>
+
+    <!-- Grid responsivo: 1 col (móvil) -> 2 cols (tablet) -> 3 cols (desktop) -->
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-y-16 gap-x-12">
+      
+      <!-- Servicio 1 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Bulb.svg" alt="Executive Assistant" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">Executive Assistant</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Dedicated administrative and strategic support to help your leadership team stay focused on core business objectives and high-level decisions
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+      <!-- Servicio 2 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Wizard.svg" alt="Wordpress Modification" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">Workshops Facilitation</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Interactive sessions designed to align your team, spark creative problem-solving, and map out clear, actionable product strategies.
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+      <!-- Servicio 3 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Chat.svg" alt="UX Communication" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">UX Communication</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Crafting clear, engaging microcopy and user-centric content that guides your customers seamlessly through every step of their digital journey.
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+      <!-- Servicio 4 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Diamond.svg" alt="Design System" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">Design System</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Building robust, scalable UI component libraries that ensure visual consistency and speed up the development process across all platforms.
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+      <!-- Servicio 5 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Book.svg" alt="Training Sessions" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">Training Sessions</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Hands-on learning experiences tailored to equip your internal teams with the latest UX/UI methodologies and design thinking principles.
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+      <!-- Servicio 6 -->
+      <div class="flex flex-col items-center text-center group">
+        <div class="mb-6 h-16 w-16 flex items-center justify-center transition-transform group-hover:-translate-y-2">
+          <img src="/icons/services/Rocket.svg" alt="Launch Strategy" class="h-10 w-10 object-contain" />
+        </div>
+        <h4 class="text-brand-black font-bold mb-3 text-lg">Launch Strategy</h4>
+        <p class="text-[15px] leading-relaxed mb-4 max-w-[280px]">
+          Comprehensive go-to-market planning to ensure your new digital product reaches the right audience and achieves maximum impact from day one.
+        </p>
+        <a href="#" class="text-brand-blue font-semibold text-sm hover:underline">Read more</a>
+      </div>
+
+    </div>
+
+    <!-- Botón de Ver todos los servicios -->
+    <div class="mt-16 flex justify-center">
+      <a href="/services" class="inline-block px-8 py-3 bg-brand-blue text-white font-semibold rounded-full hover:bg-opacity-90 hover:scale-105 transition-all shadow-md text-[15px]">
+        See all services
+      </a>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 5: BRAND STATEMENT / PHILOSOPHY
+       ========================================== -->
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-16 py-20 lg:py-32">
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+      <div class="max-w-lg order-2 lg:order-1">
+        <h2 class="text-brand-black mb-6 text-4xl lg:text-h2">
+          We design great products for amazing people
+        </h2>
+        <p class="mb-10 text-[16px] leading-relaxed">
+          We believe that behind every successful product is a deep understanding of human behavior. Partner with us to craft intuitive, accessible, and beautiful interfaces that people love to use.
+        </p>
+        
+        <!-- Botón Outline Azul -->
+        <a href="/contact" class="inline-flex items-center gap-2 px-8 py-3.5 border-2 border-brand-blue text-brand-blue font-semibold rounded-full hover:bg-brand-blue hover:text-white transition-colors duration-300 text-[15px]">
+          Contact <span>&rarr;</span>
+        </a>
+      </div>
+
+      <!-- Imagen a la derecha (Abajo en móviles) -->
+      <div class="flex justify-center lg:justify-end order-1 lg:order-2">
+        <img src="/images/image2.png" alt="Building Products Illustration" class="w-full max-w-md object-contain" />
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ==========================================
+       SECTION 6: BLOG / UPDATES
+       ========================================== -->
+  <section class="max-w-[1440px] mx-auto px-6 lg:px-16 py-20 lg:py-32 overflow-hidden">
+    <h2 class="text-brand-black mb-12 text-4xl lg:text-h2">Blog</h2>
+    
+    <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+      
+      <!-- Artículo Destacado (Izquierda) -->
+      <div class="relative group cursor-pointer overflow-hidden rounded-sm h-[400px] lg:h-[500px]">
+        <img src="/images/image4.jpg" alt="Main Blog Article" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" />
+        
+        <div class="absolute bottom-0 left-0 bg-brand-blue p-6 lg:p-8 w-[85%] sm:w-[70%]">
+          <h3 class="text-white text-xl lg:text-2xl font-bold font-serif leading-tight">
+            The power of accessibility<br />
+            in web browsing
+          </h3>
+        </div>
+      </div>
+
+      <!-- Lista de Artículos Secundarios (Derecha) -->
+      <!-- Contenedor con scroll horizontal en móvil y apilado vertical en desktop -->
+      <div class="flex flex-row lg:flex-col overflow-x-auto lg:overflow-visible gap-6 lg:gap-10 py-2 pb-6 lg:pb-2 snap-x snap-mandatory flex-nowrap -mx-6 px-6 lg:mx-0 lg:px-0 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden">
+        
+        <!-- Sub-artículo 1 -->
+        <!-- Le damos un ancho fijo en móvil (w-[80vw]) para que no se comprima, y w-full en desktop -->
+        <a href="#" class="flex flex-col sm:flex-row gap-5 group shrink-0 w-[80vw] sm:w-[400px] lg:w-full snap-start">
+          <div class="w-full sm:w-40 h-48 sm:h-32 shrink-0 overflow-hidden rounded-sm">
+            <img src="/images/image5.jpg" alt="Blog Thumb 1" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          </div>
+          <div class="flex flex-col justify-center">
+            <h4 class="text-brand-black font-bold mb-2 text-lg group-hover:text-brand-blue transition-colors">The ROI of Investing in UX Design</h4>
+            <p class="text-sm leading-relaxed line-clamp-3">
+              Discover how prioritizing user experience can significantly reduce development costs, increase conversion rates, and build long-term customer loyalty in competitive markets.
+            </p>
+          </div>
+        </a>
+
+        <!-- Sub-artículo 2 -->
+        <a href="#" class="flex flex-col sm:flex-row gap-5 group shrink-0 w-[80vw] sm:w-[400px] lg:w-full snap-start">
+          <div class="w-full sm:w-40 h-48 sm:h-32 shrink-0 overflow-hidden rounded-sm">
+            <img src="/images/image6.jpg" alt="Blog Thumb 2" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          </div>
+          <div class="flex flex-col justify-center">
+            <h4 class="text-brand-black font-bold mb-2 text-lg group-hover:text-brand-blue transition-colors">How to Build a Scalable Design System</h4>
+            <p class="text-sm leading-relaxed line-clamp-3">
+              Learn the foundational steps to create a dynamic design system that grows with your company, ensuring brand consistency and faster time-to-market.
+            </p>
+          </div>
+        </a>
+
+        <!-- Sub-artículo 3 -->
+        <a href="#" class="flex flex-col sm:flex-row gap-5 group shrink-0 w-[80vw] sm:w-[400px] lg:w-full snap-start">
+          <div class="w-full sm:w-40 h-48 sm:h-32 shrink-0 overflow-hidden rounded-sm">
+            <img src="/images/image7.jpg" alt="Blog Thumb 3" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110" />
+          </div>
+          <div class="flex flex-col justify-center">
+            <h4 class="text-brand-black font-bold mb-2 text-lg group-hover:text-brand-blue transition-colors">Mastering Remote Workshop Facilitation</h4>
+            <p class="text-sm leading-relaxed line-clamp-3">
+              Explore proven techniques and digital tools to keep your remote teams engaged, creative, and productive during strategic brainstorming sessions.
+            </p>
+          </div>
+        </a>
+
+      </div>
+
+    </div>
+  </section>
+
+</Layout>
