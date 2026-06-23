@@ -2,6 +2,10 @@
 
 Weserve es una página web estática diseñada para una agencia ficticia de diseño y consultoría UX/UI. Este proyecto sirve como un portafolio frontend para demostrar habilidades en maquetación moderna, diseño responsivo y optimización de rendimiento.
 
+### Actualización 1.0.1
+- Mejoras en la accesibilidad web (index.astro, Footer,astro).
+- Cambio del icono de la pagina.
+
 ## Características Principales
 
 *   **Diseño 100% Responsivo:** Adaptación fluida desde dispositivos móviles hasta pantallas Ultra Wide, utilizando un enfoque *Mobile-First*.
